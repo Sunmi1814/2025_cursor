@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>자기소개서</title>
+    <meta name="description" content="2000자 미만의 간단한 자기소개서 페이지" />
+    <style>
+      :root { color-scheme: light dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf3 100%);
+        color: #222;
+      }
+      .container {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+      .card {
+        background: #fff;
+        border-radius: 14px;
+        padding: 32px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        border: 1px solid rgba(0,0,0,0.05);
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 16px;
+      }
+      .avatar {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #6a8dff, #7fd1ae);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+      h1 { font-size: 28px; margin: 0; }
+      .subtitle { color: #666; margin: 2px 0 0; font-size: 14px; }
+      section { margin-top: 24px; }
+      h2 { font-size: 18px; margin: 0 0 8px; }
+      ul { margin: 8px 0 0 20px; }
+      li { margin: 4px 0; }
+      .meta { display: flex; flex-wrap: wrap; gap: 10px; color: #555; font-size: 14px; }
+      a { color: #3164ff; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      footer { margin-top: 28px; color: #888; font-size: 12px; text-align: center; }
+      @media (max-width: 520px) {
+        .card { padding: 24px; }
+        header { flex-direction: row; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card" role="article" aria-labelledby="title">
+        <header>
+          <div class="avatar" aria-hidden="true">ME</div>
+          <div>
+            <h1 id="title">홍길동</h1>
+            <p class="subtitle">사용자 경험을 중시하는 프론트엔드 지망 개발자</p>
+          </div>
+        </header>
+
+        <section aria-labelledby="about">
+          <h2 id="about">소개</h2>
+          <p>
+            안녕하세요, 문제를 구조적으로 분석하고 깔끔한 UI를 만드는 것을 좋아하는 홍길동입니다.
+            저는 작은 개선이 큰 사용자 만족으로 이어진다고 믿으며, 명확한 커뮤니케이션과 반복 가능한 개발 프로세스를 통해
+            팀과 제품이 함께 성장하는 경험을 만들어 왔습니다. 새로운 기술을 탐구하되, 현재 문제에 가장 적합한 해법을 고르는 것을
+            우선합니다. 꾸준함과 책임감을 바탕으로 오늘의 한 줄이 내일의 가치를 만든다고 생각합니다.
+          </p>
+        </section>
+
+        <section aria-labelledby="skills">
+          <h2 id="skills">핵심 역량</h2>
+          <ul>
+            <li>웹 기초: HTML5, CSS3, 반응형 레이아웃, 접근성(ARIA)</li>
+            <li>프론트엔드: JavaScript(ES6+), 컴포넌트 기반 사고</li>
+            <li>협업: Git 브랜치 전략, 코드 리뷰, 문서화</li>
+            <li>문제 해결: 재현 → 가설 → 검증 → 회고의 루프 실행</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="experience">
+          <h2 id="experience">프로젝트 · 경험</h2>
+          <ul>
+            <li>토이 프로젝트로 반응형 랜딩 페이지 제작 및 성능 최적화(Lighthouse 95+)</li>
+            <li>팀 스터디에서 컴포넌트 스타일 가이드 작성, 일관된 UI 도입</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="contact">
+          <h2 id="contact">연락처</h2>
+          <div class="meta">
+            <span>이메일: <a href="mailto:you@example.com">you@example.com</a></span>
+            <span>GitHub: <a href="https://github.com/your-id" target="_blank" rel="noreferrer noopener">github.com/your-id</a></span>
+            <span>블로그: <a href="https://your-blog.example" target="_blank" rel="noreferrer noopener">your-blog.example</a></span>
+          </div>
+        </section>
+
+        <footer>© 2025 Hong Gil-dong. All rights reserved.</footer>
+      </div>
+    </div>
+  </body>
+</html>
+
+
